@@ -1,0 +1,123 @@
+
+/* ページ全体 */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    box-sizing: border-box;
+
+    background-color: #f5f6f8;
+    color: #1f2937;
+}
+
+/* ログインカード */
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 32px;
+    box-sizing: border-box;
+
+    background-color: #ffffff;
+    border: 1px solid #dde1e6;
+    border-radius: 6px;
+}
+
+/* 見出し */
+.login-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.login-brand {
+    margin: 0 0 12px;
+    color: #287a60;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.login-heading h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+}
+
+.login-description {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* フォーム */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+}
+
+.login-form label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* 入力欄 */
+.login-form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+
+    font-family: inherit;
+    font-size: 16px;
+    color: #1f2937;
+
+    background-color: #ffffff;
+    border: 1px solid #dde1e6;
+    border-radius: 6px;
+}
+
+.login-form input::placeholder {
+    color: #9ca3af;
+}
+
+.login-form input:focus {
+    border-color: #287a60;
+    outline: 2px solid #e7f1ec;
+}
+
+/* ログインボタン */
+.login-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 4px;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* メッセージ */
+.login-card .alert-error,
+.login-card .alert-success {
+    margin: 0 0 20px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 480px) {
+    .login-page {
+        padding: 16px;
+    }
+
+    .login-card {
+        padding: 24px;
+    }
+}
